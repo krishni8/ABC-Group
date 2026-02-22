@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Contact ABC Group. Get in touch with our customer support team for any inquiries, feedback, or assistance.">
+    <meta name="author" content="MadZoo Digital">
+    <title>Contact Us | ABC Group</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <span>🛍️ ABC Group</span>
+            </a>
+
+            <div class="navbar-menu">
+                <ul class="navbar-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <a href="login.html" class="btn btn-small btn-secondary">Login</a>
+                    <a href="cart.html" class="cart-icon">
+                        🛒
+                        <span class="cart-badge">0</span>
+                    </a>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="hero-content">
+            <h1>Contact Us</h1>
+            <p>We'd love to hear from you. Get in touch with our team.</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start;">
+                <!-- Contact Form -->
+                <div class="card" style="padding: 2rem;">
+                    <h2 style="margin-bottom: 1.5rem;">Send Us a Message</h2>
+
+                    <!-- Success Message -->
+                    <div class="form-success" id="contact-success"></div>
+
+                    <form id="contact-form">
+                        <!-- Name Field -->
+                        <div class="form-group">
+                            <label for="contact-name" class="form-label">Full Name *</label>
+                            <input type="text" id="contact-name" class="form-input" placeholder="Enter your full name"
+                                required>
+                            <div id="contact-name-error" class="form-error"></div>
+                        </div>
+
+                        <!-- Email Field -->
+                        <div class="form-group">
+                            <label for="contact-email" class="form-label">Email Address *</label>
+                            <input type="email" id="contact-email" class="form-input"
+                                placeholder="your.email@example.com" required>
+                            <div id="contact-email-error" class="form-error"></div>
+                        </div>
+
+                        <!-- Subject Field -->
+                        <div class="form-group">
+                            <label for="contact-subject" class="form-label">Subject *</label>
+                            <input type="text" id="contact-subject" class="form-input"
+                                placeholder="What is this regarding?" required>
+                            <div id="contact-subject-error" class="form-error"></div>
+                        </div>
+
+                        <!-- Message Field -->
+                        <div class="form-group">
+                            <label for="contact-message" class="form-label">Message *</label>
+                            <textarea id="contact-message" class="form-textarea" placeholder="Type your message here..."
+                                required></textarea>
+                            <div id="contact-message-error" class="form-error"></div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="btn btn-large btn-primary" style="width: 100%;">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Information -->
+                <div>
+                    <div class="card" style="padding: 2rem; margin-bottom: 2rem;">
+                        <h3 style="margin-bottom: 1.5rem;">Contact Information</h3>
+
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem;">
+                            <div style="font-size: 2rem;">📍</div>
+                            <div>
+                                <h5 style="margin-bottom: 0.25rem;">Address</h5>
+                                <p style="color: var(--text-gray);">123 Tech Street, Digital City, DC 12345</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem;">
+                            <div style="font-size: 2rem;">📞</div>
+                            <div>
+                                <h5 style="margin-bottom: 0.25rem;">Phone</h5>
+                                <p style="color: var(--text-gray);">+1 (555) 123-4567</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem; margin-bottom: 1.5rem;">
+                            <div style="font-size: 2rem;">📧</div>
+                            <div>
+                                <h5 style="margin-bottom: 0.25rem;">Email</h5>
+                                <p style="color: var(--text-gray);">info@abcgroup.com</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; gap: 1rem;">
+                            <div style="font-size: 2rem;">⏰</div>
+                            <div>
+                                <h5 style="margin-bottom: 0.25rem;">Business Hours</h5>
+                                <p style="color: var(--text-gray);">Monday - Friday: 9:00 AM - 6:00 PM</p>
+                                <p style="color: var(--text-gray);">Saturday: 10:00 AM - 4:00 PM</p>
+                                <p style="color: var(--text-gray);">Sunday: Closed</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="padding: 2rem; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+                        <h3 style="color: white; margin-bottom: 1rem;">Need Immediate Help?</h3>
+                        <p style="color: rgba(255, 255, 255, 0.9); margin-bottom: 1.5rem;">
+                            Our customer support team is available 24/7 to assist you with any questions or concerns.
+                        </p>
+                        <div style="display: flex; gap: 0.5rem;">
+                            <a href="#" class="btn btn-accent" style="flex: 1; text-align: center;">Live Chat</a>
+                            <a href="#" class="btn"
+                                style="flex: 1; text-align: center; background: white; color: var(--primary-purple);">Call
+                                Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" style="background: var(--light-bg);">
+        <div class="container">
+            <div class="section-title">
+                <h2>Frequently Asked Questions</h2>
+                <p>Find quick answers to common questions</p>
+            </div>
+
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; margin-top: 2rem;">
+                <div class="card" style="padding: 1.5rem;">
+                    <h5 style="color: var(--primary-purple); margin-bottom: 0.5rem;">What are your shipping options?
+                    </h5>
+                    <p style="color: var(--text-gray); font-size: 0.9375rem;">We offer free standard shipping on orders
+                        over $50. Express shipping is available for an additional fee.</p>
+                </div>
+
+                <div class="card" style="padding: 1.5rem;">
+                    <h5 style="color: var(--primary-purple); margin-bottom: 0.5rem;">What is your return policy?</h5>
+                    <p style="color: var(--text-gray); font-size: 0.9375rem;">We accept returns within 30 days of
+                        purchase for a full refund. Products must be in original condition.</p>
+                </div>
+
+                <div class="card" style="padding: 1.5rem;">
+                    <h5 style="color: var(--primary-purple); margin-bottom: 0.5rem;">Do you offer warranty on products?
+                    </h5>
+                    <p style="color: var(--text-gray); font-size: 0.9375rem;">Yes, all our products come with a minimum
+                        1-year manufacturer warranty. Extended warranties are available.</p>
+                </div>
+
+                <div class="card" style="padding: 1.5rem;">
+                    <h5 style="color: var(--primary-purple); margin-bottom: 0.5rem;">How can I track my order?</h5>
+                    <p style="color: var(--text-gray); font-size: 0.9375rem;">Once your order ships, you'll receive a
+                        tracking number via email to monitor your delivery status.</p>
+                </div>
+
+                <div class="card" style="padding: 1.5rem;">
+                    <h5 style="color: var(--primary-purple); margin-bottom: 0.5rem;">Are all products authentic?</h5>
+                    <p style="color: var(--text-gray); font-size: 0.9375rem;">Absolutely! We only sell 100% authentic
+                        products directly from authorized distributors and manufacturers.</p>
+                </div>
+
+                <div class="card" style="padding: 1.5rem;">
+                    <h5 style="color: var(--primary-purple); margin-bottom: 0.5rem;">What payment methods do you accept?
+                    </h5>
+                    <p style="color: var(--text-gray); font-size: 0.9375rem;">We accept all major credit cards, PayPal,
+                        and other secure payment methods for your convenience.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ABC Group</h4>
+                    <p>Your trusted partner for premium tech products. Quality, innovation, and customer satisfaction
+                        are at the heart of everything we do.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Shop</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="cart.html">Shopping Cart</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <a href="#">FAQs</a>
+                    <a href="#">Shipping Information</a>
+                    <a href="#">Returns & Exchanges</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 123 Tech Street, Digital City, DC 12345</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>📧 info@abcgroup.com</p>
+                    <p>⏰ Mon-Fri: 9AM - 6PM</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ABC Group. All rights reserved. | Designed by MadZoo Digital</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

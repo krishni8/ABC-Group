@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View detailed information about our products at ABC Group.">
+    <meta name="author" content="MadZoo Digital">
+    <title>Product Details | ABC Group</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        /* Product Details Specific Styles */
+        .breadcrumb {
+            padding: 1rem 0;
+            font-size: 0.875rem;
+            color: var(--text-gray);
+        }
+
+        .breadcrumb a {
+            color: var(--primary-purple);
+            margin: 0 0.25rem;
+        }
+
+        .breadcrumb a:hover {
+            text-decoration: underline;
+        }
+
+        .product-details-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            margin-top: 2rem;
+        }
+
+        .product-image-container {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--shadow-lg);
+            text-align: center;
+        }
+
+        .product-image-large {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            border-radius: var(--radius-md);
+            transition: transform 0.3s ease;
+            cursor: zoom-in;
+        }
+
+        .product-image-large:hover {
+            transform: scale(1.05);
+        }
+
+        .product-details-content {
+            background: white;
+            border-radius: var(--radius-lg);
+            padding: 2rem;
+            box-shadow: var(--shadow-lg);
+        }
+
+        .product-category {
+            color: var(--primary-purple);
+            font-weight: 600;
+            font-size: 0.875rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+        }
+
+        .product-title {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .product-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .stars {
+            color: #F59E0B;
+            font-size: 1.25rem;
+        }
+
+        .product-price-large {
+            font-size: 3rem;
+            font-weight: 700;
+            background: var(--primary-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 1.5rem;
+        }
+
+        .product-description-full {
+            line-height: 1.8;
+            color: var(--text-gray);
+            margin-bottom: 2rem;
+            font-size: 1.0625rem;
+        }
+
+        .product-features {
+            background: var(--light-bg);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            margin-bottom: 2rem;
+        }
+
+        .product-features h4 {
+            margin-bottom: 1rem;
+        }
+
+        .product-features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .product-features li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .product-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--success-green);
+            font-weight: 700;
+        }
+
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .quantity-selector label {
+            font-weight: 600;
+        }
+
+        .quantity-selector input {
+            width: 80px;
+            padding: 0.5rem;
+            text-align: center;
+            border: 2px solid var(--border-color);
+            border-radius: var(--radius-md);
+            font-weight: 600;
+        }
+
+        .add-to-cart-section {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        @media (max-width: 768px) {
+            .product-details-container {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .product-title {
+                font-size: 2rem;
+            }
+
+            .product-price-large {
+                font-size: 2.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <span>🛍️ ABC Group</span>
+            </a>
+
+            <div class="navbar-menu">
+                <ul class="navbar-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <a href="login.html" class="btn btn-small btn-secondary">Login</a>
+                    <a href="cart.html" class="cart-icon">
+                        🛒
+                        <span class="cart-badge">0</span>
+                    </a>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="section" style="padding-top: 1rem; padding-bottom: 0;">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a> / <a href="products.html">Shop</a> / <span id="breadcrumb-product">Product
+                    Details</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Details Section -->
+    <section class="section">
+        <div class="container">
+            <div class="product-details-container">
+                <!-- Product Image -->
+                <div class="product-image-container">
+                    <img id="product-image" src="https://via.placeholder.com/500x500/667eea/ffffff?text=Product"
+                        alt="Product" class="product-image-large">
+                </div>
+
+                <!-- Product Information -->
+                <div class="product-details-content">
+                    <div class="product-category" id="product-category">TECH PRODUCT</div>
+                    <h1 class="product-title" id="product-title">Product Name</h1>
+
+                    <div class="product-rating">
+                        <span class="stars">⭐⭐⭐⭐⭐</span>
+                        <span style="color: var(--text-gray);">(4.8 / 5.0 - 120 reviews)</span>
+                    </div>
+
+                    <div class="product-price-large" id="product-price">$0.00</div>
+
+                    <p class="product-description-full" id="product-description">
+                        Product description will be loaded here.
+                    </p>
+
+                    <div class="product-features">
+                        <h4>Key Features</h4>
+                        <ul id="product-features">
+                            <li>Premium quality materials</li>
+                            <li>Latest technology integration</li>
+                            <li>1-year warranty included</li>
+                            <li>Free shipping on orders over $50</li>
+                        </ul>
+                    </div>
+
+                    <div class="quantity-selector">
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" value="1" min="1" max="10">
+                    </div>
+
+                    <div class="add-to-cart-section">
+                        <button class="btn btn-large btn-primary" id="add-to-cart-btn">Add to Cart</button>
+                        <a href="products.html" class="btn btn-large btn-secondary">Continue Shopping</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Related Products -->
+            <div class="section-title mt-5">
+                <h2>You May Also Like</h2>
+                <p>Check out these related products</p>
+            </div>
+
+            <div class="product-grid" style="margin-top: 2rem;">
+                <!-- Related Product 1 -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x250/764ba2/ffffff?text=Mouse+Elite"
+                        alt="Wireless Mouse Elite" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Wireless Mouse Elite</h3>
+                        <p class="product-description">Ergonomic wireless mouse with precision tracking</p>
+                        <p class="product-price">$49.99</p>
+                        <button class="btn btn-primary"
+                            onclick="addToCart(2, 'Wireless Mouse Elite', 49.99, 'https://via.placeholder.com/300x250/764ba2/ffffff?text=Mouse+Elite')">Add
+                            to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Related Product 2 -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x250/f093fb/ffffff?text=Keyboard+RGB"
+                        alt="Mechanical Keyboard RGB" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Mechanical Keyboard RGB</h3>
+                        <p class="product-description">RGB backlit mechanical keyboard for gaming and productivity</p>
+                        <p class="product-price">$129.99</p>
+                        <button class="btn btn-primary"
+                            onclick "addToCart(3, 'Mechanical Keyboard RGB', 129.99, 'https://via.placeholder.com/300x250/f093fb/ffffff?text=Keyboard+RGB')">Add
+                            to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Related Product 3 -->
+                <div class="product-card">
+                    <img src="https://via.placeholder.com/300x250/38f9d7/ffffff?text=SSD+1TB" alt="Portable SSD 1TB"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Portable SSD 1TB</h3>
+                        <p class="product-description">Ultra-fast portable SSD with 1TB storage</p>
+                        <p class="product-price">$149.99</p>
+                        <button class="btn btn-primary"
+                            onclick="addToCart(7, 'Portable SSD 1TB', 149.99, 'https://via.placeholder.com/300x250/38f9d7/ffffff?text=SSD+1TB')">Add
+                            to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ABC Group</h4>
+                    <p>Your trusted partner for premium tech products. Quality, innovation, and customer satisfaction
+                        are at the heart of everything we do.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Shop</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="cart.html">Shopping Cart</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <a href="#">FAQs</a>
+                    <a href="#">Shipping Information</a>
+                    <a href="#">Returns & Exchanges</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 123 Tech Street, Digital City, DC 12345</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>📧 info@abcgroup.com</p>
+                    <p>⏰ Mon-Fri: 9AM - 6PM</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ABC Group. All rights reserved. | Designed by MadZoo Digital</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+    <script>
+        // Load product details from URL parameter
+        document.addEventListener('DOMContentLoaded', function () {
+            const urlParams = new URLSearchParams(window.location.search);
+            const productId = parseInt(urlParams.get('id')) || 1;
+
+            // Get product data
+            const product = getProductById(productId);
+
+            if (product) {
+                // Update page content
+                document.getElementById('product-title').textContent = product.name;
+                document.getElementById('product-category').textContent = product.category.toUpperCase();
+                document.getElementById('product-price').textContent = '$' + product.price.toFixed(2);
+                document.getElementById('product-description').textContent = product.description;
+                document.getElementById('product-image').src = product.image;
+                document.getElementById('product-image').alt = product.name;
+                document.getElementById('breadcrumb-product').textContent = product.name;
+                document.title = product.name + ' | ABC Group';
+
+                // Add to cart button functionality
+                document.getElementById('add-to-cart-btn').addEventListener('click', function () {
+                    const quantity = parseInt(document.getElementById('quantity').value) || 1;
+
+                    // Add to cart multiple times based on quantity
+                    for (let i = 0; i < quantity; i++) {
+                        if (i === 0) {
+                            addToCart(product.id, product.name, product.price, product.image);
+                        } else {
+                            // For subsequent items, just update quantity
+                            const existingItem = cart.find(item => item.id === product.id);
+                            if (existingItem) {
+                                existingItem.quantity += 1;
+                            }
+                        }
+                    }
+
+                    saveCart();
+                    updateCartBadge();
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>

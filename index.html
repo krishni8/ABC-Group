@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="ABC Group - Your trusted source for premium tech products. Browse our collection of laptops, smartphones, and accessories.">
+    <meta name="keywords" content="e-commerce, tech products, laptops, smartphones, accessories, ABC Group">
+    <meta name="author" content="MadZoo Digital">
+    <title>ABC Group - Premium Tech Products | Home</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <span>🛍️ ABC Group</span>
+            </a>
+
+            <div class="navbar-menu">
+                <ul class="navbar-links">
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="products.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <a href="login.html" class="btn btn-small btn-secondary">Login</a>
+                    <a href="cart.html" class="cart-icon">
+                        🛒
+                        <span class="cart-badge">0</span>
+                    </a>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="fade-in">Welcome to ABC Group</h1>
+            <p class="fade-in">Your Trusted Partner for Premium Tech Products</p>
+            <p class="fade-in">Discover cutting-edge technology, unbeatable prices, and exceptional service</p>
+            <div class="hero-actions fade-in">
+                <a href="products.html" class="btn btn-large btn-primary">Shop Now</a>
+                <a href="about.html" class="btn btn-large btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Featured Products</h2>
+                <p>Explore our handpicked selection of bestselling tech products</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card">
+                    <img src="laptop.webp"
+                        alt="Premium Laptop Pro" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Premium Laptop Pro</h3>
+                        <p class="product-description">High-performance laptop with latest processor and stunning
+                            display</p>
+                        <p class="product-price">$1,299.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(1, 'Premium Laptop Pro', 1299.99, 'https://via.placeholder.com/300x250/667eea/ffffff?text=Laptop+Pro')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=1" class="btn btn-secondary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card">
+                    <img src="samsung.jpg" alt="Smartphone X Pro"
+                        class="product-img"  width="300" height="400">
+                    <div class="product-info">
+                        <h3 class="product-name">Smartphone X Pro</h3>
+                        <p class="product-description">Latest flagship smartphone with advanced camera system</p>
+                        <p class="product-price">$999.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(4, 'Smartphone X Pro', 999.99, 'smart phone')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=4" class="btn btn-secondary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card">
+                    <img src="headphone.gif"
+                        alt="Noise-Cancelling Headphones" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Noise-Cancelling Headphones</h3>
+                        <p class="product-description">Premium headphones with active noise cancellation</p>
+                        <p class="product-price">$299.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(6, 'Noise-Cancelling Headphones', 299.99, 'https://via.placeholder.com/300x250/43e97b/ffffff?text=Headphones')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=6" class="btn btn-secondary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <style>
+                    .product-card {
+                        width: 300px;
+                        border: 1px solid #ddd;
+                        border-radius: 10px;
+                        overflow: hidden;
+                    }
+
+                    .product-img {
+                        width: 100%;
+                        height: 250px;
+                        object-fit: cover;
+                        display: block;
+                    }
+                </style>
+                <!-- Product Card 4 -->
+                <div class="product-card">
+                    <img src="monitor.jpg" alt="4K Monitor Ultra"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">4K Monitor Ultra</h3>
+                        <p class="product-description">32-inch 4K monitor with HDR support</p>
+                        <p class="product-price">$599.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(5, '4K Monitor Ultra', 599.99, 'https://via.placeholder.com/300x250/00f2fe/ffffff?text=Monitor+4K')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=5" class="btn btn-secondary">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5">
+                <a href="products.html" class="btn btn-large btn-accent">View All Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="section" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
+        <div class="container">
+            <div class="section-title">
+                <h2 style="color: white;">Why Choose ABC Group?</h2>
+                <p style="color: rgba(255, 255, 255, 0.9);">We're committed to providing the best shopping experience
+                </p>
+            </div>
+
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 3rem;">
+                <div class="card card-glass" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🚚</div>
+                    <h4>Free Shipping</h4>
+                    <p>Free delivery on orders over $50</p>
+                </div>
+
+                <div class="card card-glass" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">🔒</div>
+                    <h4>Secure Payment</h4>
+                    <p>100% secure payment processing</p>
+                </div>
+
+                <div class="card card-glass" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">⭐</div>
+                    <h4>Premium Quality</h4>
+                    <p>Only authentic, high-quality products</p>
+                </div>
+
+                <div class="card card-glass" style="text-align: center;">
+                    <div style="font-size: 3rem; margin-bottom: 1rem;">💬</div>
+                    <h4>24/7 Support</h4>
+                    <p>Customer support available anytime</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ABC Group</h4>
+                    <p>Your trusted partner for premium tech products. Quality, innovation, and customer satisfaction
+                        are at the heart of everything we do.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Shop</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="cart.html">Shopping Cart</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <a href="#">FAQs</a>
+                    <a href="#">Shipping Information</a>
+                    <a href="#">Returns & Exchanges</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 123 Tech Street, Digital City, DC 12345</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>📧 info@abcgroup.com</p>
+                    <p>⏰ Mon-Fri: 9AM - 6PM</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ABC Group. All rights reserved. | Designed by MadZoo Digital</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>

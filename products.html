@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Browse our complete collection of premium tech products. Laptops, smartphones, accessories, and more at ABC Group.">
+    <meta name="keywords" content="shop, products, tech store, laptops, smartphones, accessories">
+    <meta name="author" content="MadZoo Digital">
+    <title>Shop All Products | ABC Group</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="index.html" class="navbar-brand">
+                <span>🛍️ ABC Group</span>
+            </a>
+
+            <div class="navbar-menu">
+                <ul class="navbar-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+                <div class="navbar-actions">
+                    <a href="login.html" class="btn btn-small btn-secondary">Login</a>
+                    <a href="cart.html" class="cart-icon">
+                        🛒
+                        <span class="cart-badge">0</span>
+                    </a>
+                </div>
+
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="hero" style="padding: 3rem 0;">
+        <div class="hero-content">
+            <h1>Shop All Products</h1>
+            <p>Explore our complete collection of premium tech products</p>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section">
+        <div class="container">
+            <!-- All Products Grid -->
+            <div class="product-grid">
+                <!-- Product 1: Premium Laptop Pro -->
+                <div class="product-card">
+                    <img src="laptop.webp"
+                        alt="Premium Laptop Pro" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Premium Laptop Pro</h3>
+                        <p class="product-description">High-performance laptop with latest processor and stunning
+                            display</p>
+                        <p class="product-price">$1,299.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(1, 'Premium Laptop Pro', 1299.99, 'https://via.placeholder.com/300x250/667eea/ffffff?text=Laptop+Pro')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=1" class="btn btn-secondary">Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2: Wireless Mouse Elite -->
+                <div class="product-card">
+                    <img src="wireless mouse.webp"
+                        alt="Wireless Mouse Elite" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Wireless Mouse Elite</h3>
+                        <p class="product-description">Ergonomic wireless mouse with precision tracking</p>
+                        <p class="product-price">$49.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(2, 'Wireless Mouse Elite', 49.99, 'https://via.placeholder.com/300x250/764ba2/ffffff?text=Mouse+Elite')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=2" class="btn btn-secondary">Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3: Mechanical Keyboard RGB -->
+                <div class="product-card">
+                    <img src="mechnical keyboard.avif"
+                        alt="Mechanical Keyboard RGB" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Mechanical Keyboard RGB</h3>
+                        <p class="product-description">RGB backlit mechanical keyboard for gaming and productivity</p>
+                        <p class="product-price">$129.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(3, 'Mechanical Keyboard RGB', 129.99, 'https://via.placeholder.com/300x250/f093fb/ffffff?text=Keyboard+RGB')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=3" class="btn btn-secondary">Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 4: Smartphone X Pro -->
+                <div class="product-card">
+                    <img src="samsung.jpg" alt="Smartphone X Pro"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Smartphone X Pro</h3>
+                        <p class="product-description">Latest flagship smartphone with advanced camera system</p>
+                        <p class="product-price">$999.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(4, 'Smartphone X Pro', 999.99, 'https://via.placeholder.com/300x250/4facfe/ffffff?text=Phone+X+Pro')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=4" class="btn btn-secondary">Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 5: 4K Monitor Ultra -->
+                <div class="product-card">
+                    <img src="monitor.jpg" alt="4K Monitor Ultra"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">4K Monitor Ultra</h3>
+                        <p class="product-description">32-inch 4K monitor with HDR support</p>
+                        <p class="product-price">$599.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(5, '4K Monitor Ultra', 599.99, 'https://via.placeholder.com/300x250/00f2fe/ffffff?text=Monitor+4K')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=5" class="btn btn-secondary">Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 6: Noise-Cancelling Headphones -->
+                <div class="product-card">
+                    <img src="headphone.gif"
+                        alt="Noise-Cancelling Headphones" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Noise-Cancelling Headphones</h3>
+                        <p class="product-description">Premium headphones with active noise cancellation</p>
+                        <p class="product-price">$299.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(6, 'Noise-Cancelling Headphones', 299.99, 'https://via.placeholder.com/300x250/43e97b/ffffff?text=Headphones')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=6" class="btn btn-secondary">Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 7: Portable SSD 1TB -->
+                <div class="product-card">
+                    <img src="ssd.jpg" alt="Portable SSD 1TB"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Portable SSD 1TB</h3>
+                        <p class="product-description">Ultra-fast portable SSD with 1TB storage</p>
+                        <p class="product-price">$149.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(7, 'Portable SSD 1TB', 149.99, 'https://via.placeholder.com/300x250/38f9d7/ffffff?text=SSD+1TB')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=7" class="btn btn-secondary">Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 8: Webcam HD Pro -->
+                <div class="product-card">
+                    <img src="wedcam.jpg" alt="Webcam HD Pro"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Webcam HD Pro</h3>
+                        <p class="product-description">1080p HD webcam with auto-focus and low-light correction</p>
+                        <p class="product-price">$89.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(8, 'Webcam HD Pro', 89.99, 'https://via.placeholder.com/300x250/fa709a/ffffff?text=Webcam+HD')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=8" class="btn btn-secondary">Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 9: Tablet Pro 12.9" -->
+                <div class="product-card">
+                    <img src="tablet.webp"
+                        alt="Tablet Pro 12.9 inch" class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">Tablet Pro 12.9"</h3>
+                        <p class="product-description">Professional tablet with stylus support and all-day battery</p>
+                        <p class="product-price">$799.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary" onclick="addToCart(9, 'Tablet Pro 12.9\"', 799.99, '
+                                tablet.webp')">Add to
+                                Cart</button>
+                            <a href="product-details.html?id=9" class="btn btn-secondary">Details</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 10: USB-C Hub 7-in-1 -->
+                <div class="product-card">
+                    <img src="usb hub.webp" alt="USB-C Hub 7-in-1"
+                        class="product-img">
+                    <div class="product-info">
+                        <h3 class="product-name">USB-C Hub 7-in-1</h3>
+                        <p class="product-description">Versatile USB-C hub with 7 ports for maximum connectivity</p>
+                        <p class="product-price">$59.99</p>
+                        <div class="product-actions">
+                            <button class="btn btn-primary"
+                                onclick="addToCart(10, 'USB-C Hub 7-in-1', 59.99, 'https://via.placeholder.com/300x250/30cfd0/ffffff?text=USB+Hub')">Add
+                                to Cart</button>
+                            <a href="product-details.html?id=10" class="btn btn-secondary">Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>ABC Group</h4>
+                    <p>Your trusted partner for premium tech products. Quality, innovation, and customer satisfaction
+                        are at the heart of everything we do.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Shop</a>
+                    <a href="about.html">About Us</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="cart.html">Shopping Cart</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <a href="#">FAQs</a>
+                    <a href="#">Shipping Information</a>
+                    <a href="#">Returns & Exchanges</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms & Conditions</a>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <p>📍 123 Tech Street, Digital City, DC 12345</p>
+                    <p>📞 +1 (555) 123-4567</p>
+                    <p>📧 info@abcgroup.com</p>
+                    <p>⏰ Mon-Fri: 9AM - 6PM</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 ABC Group. All rights reserved. | Designed by MadZoo Digital</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
